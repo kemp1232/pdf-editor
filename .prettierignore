@@ -1,0 +1,9 @@
+node_modules
+dist
+public/pdfjs
+public/fonts
+tests/fixtures
+test-results
+playwright-report
+package-lock.json
+init.md
